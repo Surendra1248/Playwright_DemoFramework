@@ -17,12 +17,6 @@ node_modules/
 /playwright/.cache/
 /playwright/.auth/
 
-#  Reports 
-/reports/
-/allure-results/
-/allure-report/
-/custom-report/
-
 #  Tool / IDE config (local caches, not project files) 
 .claude/
 .commandcode/

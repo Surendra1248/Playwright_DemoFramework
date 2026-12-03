@@ -1,0 +1,14 @@
+<testsuites id="" name="" tests="5" failures="0" skipped="0" errors="0" time="21.291732">
+<testsuite name="web\tutorials-ninja-web.spec.ts" timestamp="2026-12-03T07:18:43.420Z" hostname="chromium" tests="5" failures="0" skipped="0" time="70.376" errors="0">
+<testcase name="Valid login data row 1 @master @sanity @regression @web @datadriven" classname="web\tutorials-ninja-web.spec.ts" time="16.03">
+</testcase>
+<testcase name="Invalid login data row 2 @master @sanity @regression @web @datadriven" classname="web\tutorials-ninja-web.spec.ts" time="11.542">
+</testcase>
+<testcase name="Invalid login data row 3 @master @sanity @regression @web @datadriven" classname="web\tutorials-ninja-web.spec.ts" time="15.251">
+</testcase>
+<testcase name="Invalid login data row 4 @master @sanity @regression @web @datadriven" classname="web\tutorials-ninja-web.spec.ts" time="12.473">
+</testcase>
+<testcase name="Invalid login data row 5 @master @sanity @regression @web @datadriven" classname="web\tutorials-ninja-web.spec.ts" time="15.08">
+</testcase>
+</testsuite>
+</testsuites>
